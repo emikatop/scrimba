@@ -14,3 +14,8 @@ console.log(bonusPoints);
 
 bonusPointsn = bonusPoints + 45;
 console.log(bonusPoints);               
+
+
+function increment() {
+    console.log ("The button was clicked");
+}
